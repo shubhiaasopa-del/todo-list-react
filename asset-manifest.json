@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/todo-list-react/static/css/main.f855e6bc.css",
+    "main.js": "/todo-list-react/static/js/main.e695298b.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/todo-list-react/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/girl.png": "/todo-list-react/static/media/girl.c1e4e7fd806a40a41b9a.png",
+    "index.html": "/todo-list-react/index.html",
+    "main.f855e6bc.css.map": "/todo-list-react/static/css/main.f855e6bc.css.map",
+    "main.e695298b.js.map": "/todo-list-react/static/js/main.e695298b.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/todo-list-react/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.e695298b.js"
+  ]
+}
